@@ -1,2 +1,0 @@
-# Fauzan
-GitHub Profile README
